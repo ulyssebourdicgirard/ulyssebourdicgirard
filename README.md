@@ -20,7 +20,7 @@ Interested in flight dynamics, Guidance-Navigation-Control (GNC), and software d
 #### [simpleSwarmSim](https://github.com/ulyssebourdicgirard/simpleSwarmSim)
 A Python prototype developed to simulate drone swarms and explore autonomous behaviors.
 * **Stack:** Python, PyTorch, NumPy.
-* **Core aspects:** Tuning behavioral model parameters with **genetic algorithms**, path planning, and dynamic obstacle avoidance using the **RRT** algorithm.
+* **Core aspects:** Tuning behavioral model parameters with **genetic algorithms**
 
 #### 🏎️ TLS'e Racing (Formula Student)
 * **Powertrain Team & Scrum Master:** Working on electric propulsion systems, coordinating battery module design and assembly, and helping manage team sprint schedules.
