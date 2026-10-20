@@ -41,7 +41,7 @@ My work bridges the gap between **advanced mathematical R&D** (multi-agent bio-i
     <td width="25%" valign="top"><b>Computing, AI & Simulation</b></td>
     <td>
       <b>Languages:</b> Python, Embedded C, Matlab<br>
-      <b>Scientific & HPC:</b> PyTorch (Multi-GPU Tensor Engines, <code>torch.no_grad()</code>), NumPy, SciPy, Pandas, MATLAB / Simulink<br>
+      <b>Scientific & HPC:</b> PyTorch (Multi-GPU Tensor Engines), NumPy, SciPy, Pandas, MATLAB / Simulink<br>
       <b>Machine Learning:</b> LSTM Recurrent Neural Networks, Genetic Algorithms & Evolutionary Optimisation
     </td>
   </tr>
