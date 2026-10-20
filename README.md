@@ -8,8 +8,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-ulyssebourdicgirard-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ulyssebourdicgirard)
 
 **Dual-Degree Aerospace Engineering Postgraduate**  
-🎓 **MSc in Autonomous Vehicle Dynamics and Control** — *Cranfield University (UK)*  
-🎓 **Diplôme d'Ingénieur / MSc in Aerospace Engineering (Avionics & UAS)** — *ENAC (France)*
+🎓 **MSc in Autonomous Vehicle Dynamics and Control** - *Cranfield University (UK)*  
+🎓 **Diplôme d'Ingénieur / MSc in Aerospace Engineering (Avionics & UAS)** - *ENAC (France)*
 
 </div>
 
@@ -63,30 +63,30 @@ My work bridges the gap between **advanced mathematical R&D** (multi-agent bio-i
 
 ### 💻 Featured Projects & Research
 
-#### 🛸 [simpleSwarmSim](https://github.com/ulyssebourdicgirard/simpleSwarmSim) — High-Throughput Bio-Inspired Drone Swarm Simulator
+#### 🛸 [simpleSwarmSim](https://github.com/ulyssebourdicgirard/simpleSwarmSim) - High-Throughput Bio-Inspired Drone Swarm Simulator
 *Research project co-developed at ENAC (PIR) exploring collective multi-agent behaviors for Search and Rescue (SAR).*
 * **Multi-GPU Tensor Engine:** Architected a vectorised simulation testbed in **PyTorch** running across **dual NVIDIA RTX 3080 GPUs** without gradient graph overhead, evaluating evolutionary populations of **5,000 candidate controllers across 400,000+ flight trials**.
 * **Bio-Inspired Flocking Dynamics:** Implemented non-linear social potential fields (*Hemigrammus rhodostomus* fish schooling model) with 3D altitude control and actuator low-pass filtering, emerging robust collective **vortex milling** formations.
 * **Decentralised Stigmergic Mapping:** Designed a distributed environmental decay grid (*spoilage grid*) with inverse-square sensor projection. Demonstrated that asynchronous $K$-NN local map sharing ($K=2$) achieves **89.6% spatial SAR coverage**, matching a centralised oracle while slashing bandwidth by **>90%**.
 
-#### 🛩️ Autonomous Fixed-Wing UAV — [IMechE UAS Challenge](https://www.imeche.org/events/challenges/uas-challenge)
-*Technical Lead for Aerodynamics & Stability — UIAS Society, Cranfield University (2026 – Present)*
+#### 🛩️ Autonomous Fixed-Wing UAV - [IMechE UAS Challenge](https://www.imeche.org/events/challenges/uas-challenge)
+*Technical Lead for Aerodynamics & Stability - UIAS Society, Cranfield University (2026 – Present)*
 * Spearheading the complete aerodynamic airframe design, airfoil selection, and static/dynamic stability derivatives analysis for a competition-grade autonomous aircraft.
 * Conducting mission trade-off studies and flight envelope sizing to optimise payload release accuracy and mission endurance under strict regulatory constraints.
 
-#### 🏎️ High-Voltage Powertrain & Safety Circuitry — TLS'e Racing (Formula Student)
+#### 🏎️ High-Voltage Powertrain & Safety Circuitry - TLS'e Racing (Formula Student)
 *Secretary General, Scrum Master & Powertrain Systems Engineer (2025 – 2026)*
 * **High-Voltage Accumulator:** Sized and engineered a **444V nominal 120s3p Li-ion battery pack** (Samsung INR21700-50S cells, 120A continuous discharge capability) across 5 modular enclosures.
 * **Safety & Avionics:** Designed, routed, and validated custom electrical schematics for **2 safety shutdown interlock PCBs** and integration with the Insulation Monitoring Device (IMD).
 * **Agile Leadership & Partnerships:** Coordinated 10+ propulsion engineers using Scrum sprints across a 50-member squad, and directly negotiated with 10 industrial suppliers to secure strategic component sponsorships.
 
-#### 🧠 Multi-Centre Electrophysiological Time-Frequency Processing — CNRS CerCo & ENAC
+#### 🧠 Multi-Centre Electrophysiological Time-Frequency Processing - CNRS CerCo & ENAC
 *Research Engineering Internship (Summer 2026)*
 * Developed automated detection pipelines in **Python & NumPy** for low-amplitude transient neural biomarkers across **100+ patient recording files** spanning 5 university hospital databases.
 * Engineered a multi-scale digital filtering architecture combining **complex Morlet wavelets**, dynamic energy envelope extraction, and selective band-pass filtering.
 * Established a **Leave-One-Centre-Out (LOCO) cross-validation protocol** across distributed clinical repositories to ensure deterministic algorithmic generalisation.
 
-#### 📍 Optimal UAV Trajectory Planning & Dynamic Collision Avoidance — ENAC
+#### 📍 Optimal UAV Trajectory Planning & Dynamic Collision Avoidance - ENAC
 *Autonomous Motion Planning in Python*
 * Programmed **Rapidly-exploring Random Tree (RRT / RRT\*)** path planning algorithms in multidimensional configuration space ($C$-space).
 
